@@ -1,7 +1,7 @@
 # NIVEL SEIS (Bandit 6 → 7)
 
 ## Objetivo:
-Encontrar la contraseña almacenada en algún lugar del servidor que pertenezca al usuario `bandit7`, al grupo `bandit6` y pese exactamente 33 bytes.
+Encontrar la contraseña almacenada en algún lugar del servidor que pertenezca al usuario `bandit7`, al grupo `bandit6` y pese exactamente 33 bytes
 
 ## Comando de conexión:
 `ssh bandit6@bandit.labs.overthewire.org -p 2220`
@@ -17,7 +17,7 @@ Encontrar la contraseña almacenada en algún lugar del servidor que pertenezca 
 - revisé el tipo de archivo con `file bandit7.password` (ASCII text), leí la clave con `cat bandit7.password` y salí con `exit`
 
 ## Resultado:
-Encontré la contraseña dentro de `/var/lib/dpkg/info/bandit7.password` cumpliendo las tres condiciones solicitadas, lo cual permite acceder al usuario `bandit7`.
+Encontré la contraseña dentro de `/var/lib/dpkg/info/bandit7.password` cumpliendo las tres condiciones solicitadas, lo cual permite acceder al usuario `bandit7`
 
 ## Contraseña:
 Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3
