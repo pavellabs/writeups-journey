@@ -12,7 +12,7 @@ Encontrar la contraseña almacenada en un archivo llamado `--spaces in this file
 - como el nombre contiene **espacios** y empieza con **guiones (`--`)**, aprendí que:
   - las comillas (`"..."`) encierran todo el nombre para que Linux no separe las palabras como argumentos distintos
   - anteponer `./` evita que el sistema interprete los guiones iniciales como una opción o parámetro
-- mostré el contenido del archivo con `cat "./--spaces in this filename--"` (también funciona `cat -- "--spaces in this filename--"`)
+- mostré el contenido del archivo con `cat ./"--spaces in this filename--"` (también funciona `cat -- "--spaces in this filename--"`)
 - cerré la sesión SSH con `exit`
 
 ## Resultado:
