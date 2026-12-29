@@ -11,7 +11,7 @@ Encontrar la contraseña almacenada en el único archivo legible por humanos den
 - listé el contenido del directorio *home* con `ls` y entré a `inhere/` con `cd inhere/`
 - revisé los archivos con `ls` y `ls -la`, encontrando `-file00` hasta `-file09`
 - probé leer archivos individuales usando `./` para evitar que el guion inicial se tratara como parámetro
-- intenté automatizar la lectura con `cat ./* ./.*` y `cat $(ls -v ./-[f]*)`, pero los caracteres binarios mezclaron la salida y `./.*` devolvió error por no haber coincidencias
+- intenté automatizar la lectura con `cat ./*`, `./.*` y `cat $(ls -v ./-[f]*)`, pero los caracteres binarios mezclaron la salida y `./.*` devolvió error por no haber coincidencias
 - usé `head -n 100 ./*` para inspeccionar todos los archivos en bloque y ubicar el texto limpio
 - confirmé el contenido con `cat ./-file07`, donde estaba la contraseña de `bandit5`
 - también comprobé dos alternativas más limpias para futuros casos similares: `grep "" ./*` (marca los binarios como coincidencias y muestra el texto de `./-file07`) y `file ./-file*` (identifica cuál es `ASCII text` sin imprimir basura en pantalla)
