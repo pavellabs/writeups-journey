@@ -16,4 +16,4 @@ Encontrar la contraseña almacenada dentro de `data.txt` junto a la palabra `mil
 Encontré la contraseña junto a `millionth` dentro de `data.txt`, lo cual permite acceder al usuario `bandit8`.
 
 ## Contraseña:
-VR1ljMayciFxbnUokuQmJFw6QC9VKtubc
+VR1ljMayciFxbnUokuQmJFw6QC9VKtub
